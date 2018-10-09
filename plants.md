@@ -11,7 +11,7 @@ Current state: planted
 
 Watering requirements: Water every week.
 
-## Plat 2
+## Plant 2
 Type: Catnip
 
 Planted: 2018.10.22.

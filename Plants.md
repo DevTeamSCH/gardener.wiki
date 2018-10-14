@@ -50,7 +50,7 @@
 
 **Watering requirements:** At least once per week.
 
-##Plant 5
+## Plant 5
 **Type:** Marigold
 
 **Planted: 2018.10.04.
@@ -61,7 +61,7 @@
 
 **Watering requirements: Twice a week.
 
-##Plant 6
+## Plant 6
 **Type:** Chives
 
 **Planted: 2018.10.04.

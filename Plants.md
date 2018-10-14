@@ -38,3 +38,36 @@
 **Current state:** First Sprouts
 
 **Watering requirements:** Water every week. (Or when the soil is getting dry.)
+
+## Plant 4
+**Type:** Basil
+
+**Planted:** 2018.10.04.
+
+**Location:** SCH1502
+
+**Current state:** First Sprouts
+
+**Watering requirements:** At least once per week.
+
+##Plant 5
+**Type:** Marigold
+
+**Planted: 2018.10.04.
+
+**Location:** SCH1502
+
+**Current State:** First Sprouts
+
+**Watering requirements: Twice a week.
+
+##Plant 6
+**Type:** Chives
+
+**Planted: 2018.10.04.
+
+**Location:** SCH1502
+
+**Current State:** First Sprouts
+
+**Watering requirements: Frequently, minimum twice a week.

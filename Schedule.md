@@ -1,8 +1,8 @@
 == 2nd week==
 
-[Milestone](https://github.com/DevTeamSCH/project-example/milestone/1)
+[Milestone](https://github.com/DevTeamSCH/gardener/milestone/1)
 
-Note: --- [Short note here.](https://www.youtube.com/watch?v=DXRkXmEK44U) ---
+Note: --- [Short note here.]() ---
 
 == 4th week==
 

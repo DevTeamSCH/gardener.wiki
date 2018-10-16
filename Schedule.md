@@ -6,36 +6,36 @@ Note: --- [Short note here.](https://www.youtube.com/watch?v=DXRkXmEK44U) ---
 
 == 4th week==
 
-[Milestone](https://github.com/DevTeamSCH/project-example/milestone/2)
+[Milestone]()
 
 Note: 
 
 == 6th week==
 
-[Milestone](https://github.com/DevTeamSCH/project-example/milestone/3)
+[Milestone]()
 
 Note: 
 
 == 8th week==
 
-[Milestone](https://github.com/DevTeamSCH/project-example/milestone/4)
+[Milestone]()
 
 Note: 
 
 == 10th week==
 
-[Milestone](https://github.com/DevTeamSCH/project-example/milestone/5)
+[Milestone]()
 
 Note: 
 
 == 12th week==
 
-[Milestone](https://github.com/DevTeamSCH/project-example/milestone/6)
+[Milestone]()
 
 Note: 
 
 == 14th week==
 
-[Milestone](https://github.com/DevTeamSCH/project-example/milestone/7)
+[Milestone]()
 
 Note: 

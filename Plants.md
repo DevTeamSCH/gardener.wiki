@@ -9,6 +9,8 @@
 
 **Location:** SCH1405
 
+**Carrer:** TODO
+
 **Current state:** First sprouts
 
 **Watering requirements:** Water every week. (Or when the soil is getting dry.)
@@ -21,6 +23,8 @@
 **First sprouts spotted:** 2018.10.13.
 
 **Location:** SCH1405
+
+**Carrer:** TODO
 
 **Current state:** First sprouts
 
@@ -46,6 +50,8 @@
 
 **Location:** SCH1502
 
+**Carrer:** TODO
+
 **Current state:** First Sprouts
 
 **Watering requirements:** At least once per week.
@@ -57,6 +63,8 @@
 
 **Location:** SCH1502
 
+**Carrer:** TODO
+
 **Current State:** First Sprouts
 
 **Watering requirements:** Twice a week.
@@ -67,6 +75,8 @@
 **Planted:** 2018.10.04.
 
 **Location:** SCH1502
+
+**Carrer:** TODO
 
 **Current State:** First Sprouts
 

@@ -2,40 +2,26 @@
 
 [Milestone](https://github.com/DevTeamSCH/gardener/milestone/1)
 
-Note: --- [Short note here.]() ---
-
-== 4th week==
-
-[Milestone]()
-
-Note: 
+Note: Collect plants
 
 == 6th week==
 
-[Milestone]()
+[Milestone](https://github.com/DevTeamSCH/gardener/milestone/2)
 
-Note: 
+Note: Specifications, Dashboard
 
 == 8th week==
 
-[Milestone]()
-
-Note: 
+> TBA
 
 == 10th week==
 
-[Milestone]()
-
-Note: 
+> TBA
 
 == 12th week==
 
-[Milestone]()
-
-Note: 
+> TBA
 
 == 14th week==
 
-[Milestone]()
-
-Note: 
+> TBA

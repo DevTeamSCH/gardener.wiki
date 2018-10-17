@@ -15,7 +15,7 @@
 
 **Watering requirements:** Water every week. (Or when the soil is getting dry.)
 
-## Plant 2
+## Cecily (Plant 2)
 **Type:** Catnip
 
 **Planted:** 2018.10.09.

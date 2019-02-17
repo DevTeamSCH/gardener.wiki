@@ -1,10 +1,6 @@
 ## Gardener - Microcontroller Plant Care System
 DevTeam Project
 
-### Short description:
-Basically this is a project that aims to make a livable environment for our plants using microcontrollers and sensors.
-Additionally there will be an easily accessible user interface that displays information about each plant.
-
 ### The workflow:
 1. Sensors detects changes
 2. Microcontroller processing and send to server
